@@ -1,0 +1,126 @@
+2026-05-03 11:55:28 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-05-03 11:55:29 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-05-03 11:55:29 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-05-03 11:55:29 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-05-03 11:55:30 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-05-03 11:56:00 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-05-03 11:56:01 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-05-03 11:56:01 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-05-03 11:56:01 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-05-03 11:56:02 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-05-03 11:59:46 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 11:59:46 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 11:59:47 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 11:59:47 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 11:59:52 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 11:59:52 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 11:59:52 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:00:07 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-05-03 12:00:07 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-05-03 12:00:09 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-05-03 12:00:09 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-05-03 12:00:14 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-05-03 12:01:55 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:01:55 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:01:56 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:01:56 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:02:00 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:02:00 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:02:00 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:02:11 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-05-03 12:02:11 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-05-03 12:02:11 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-05-03 12:02:11 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-05-03 12:02:14 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-05-03 12:04:42 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:04:42 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:04:43 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:04:43 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:04:46 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:04:46 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:04:46 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:04:46 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:04:47 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:04:47 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:04:47 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:04:54 ERROR TC_001_AccountRegistrationTest:51 - Test failed: Error communicating with the remote browser. It may have died.
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [75bbea18993b7d2783794dfc03029ae1, findElement [value, using]]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.98, fedcm:accounts: true, goog:processID: 8628, ms:edgeOptions: {debuggerAddress: localhost:51218}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2484105\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51218/devtoo..., se:cdpVersion: 147.0.3912.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 75bbea18993b7d2783794dfc03029ae1
+2026-05-03 12:04:54 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:06:47 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:06:47 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:06:48 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:06:48 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:06:50 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:06:50 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:06:51 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:06:51 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:06:51 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:06:51 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:06:51 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:06:59 ERROR TC_001_AccountRegistrationTest:51 - Test failed: Error communicating with the remote browser. It may have died.
+Build info: version: '4.20.0', revision: '866c76ca80'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [16306674914306b978b86f1e4c7d26d8, findElement [using, value]]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 147.0.3912.98, fedcm:accounts: true, goog:processID: 13144, ms:edgeOptions: {debuggerAddress: localhost:57612}, msedge: {msedgedriverVersion: 147.0.3912.86 (3a0d90fcf938..., userDataDir: C:\Users\2484105\AppData\Lo...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57612/devtoo..., se:cdpVersion: 147.0.3912.98, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 16306674914306b978b86f1e4c7d26d8
+2026-05-03 12:06:59 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:07:38 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:07:38 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:07:39 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:07:39 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:07:43 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:07:43 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:07:43 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:07:52 INFO  TC_002_LoginTest:17 - **** Starting TC_002_LoginTest  ****
+2026-05-03 12:07:53 INFO  TC_002_LoginTest:24 - clicked on myaccount link on the home page..
+2026-05-03 12:07:53 INFO  TC_002_LoginTest:26 - clicked on login link under myaccount..
+2026-05-03 12:07:53 INFO  TC_002_LoginTest:30 - Entering valid email and password..
+2026-05-03 12:07:55 INFO  TC_002_LoginTest:34 - clicked on ligin button..
+2026-05-03 12:09:27 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:09:27 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:09:28 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:09:28 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:09:30 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:09:30 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:09:31 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:09:31 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:09:32 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:09:33 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:09:33 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:09:33 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:09:34 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:09:34 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:17:30 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:17:30 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:17:31 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:17:31 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:17:33 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:17:33 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:17:34 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:17:34 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:17:36 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:17:36 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:17:36 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:17:36 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:17:37 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:17:37 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:18:39 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:18:40 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:18:40 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:18:41 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:18:43 INFO  TC_001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2026-05-03 12:18:43 INFO  TC_001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2026-05-03 12:18:44 INFO  TC_001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2026-05-03 12:18:44 INFO  TC_001_AccountRegistrationTest:28 - Providing customer details...
+2026-05-03 12:18:45 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:18:45 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:18:45 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2026-05-03 12:18:47 INFO  TC_001_AccountRegistrationTest:42 - Validating expected message..
+2026-05-03 12:18:47 INFO  TC_001_AccountRegistrationTest:47 - Test passed
+2026-05-03 12:18:47 INFO  TC_001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
